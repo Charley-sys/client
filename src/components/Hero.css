@@ -1,0 +1,617 @@
+/* =========================================================
+   CHARLES OTIENO — HERO SECTION
+   Clean professional portfolio design
+   Palette: Deep Navy + Teal
+========================================================= */
+
+.co-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+
+  background: #06111f;
+  color: #f8fafc;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.co-hero__inner {
+  width: 100%;
+  max-width: 1280px;
+
+  margin: 0 auto;
+
+  padding: 120px 40px 80px;
+}
+
+
+/* =========================================================
+   TWO-COLUMN LAYOUT
+========================================================= */
+
+.co-hero__grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.1fr)
+    minmax(360px, 0.9fr);
+
+  align-items: center;
+
+  gap: 90px;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.co-hero__content {
+  width: 100%;
+  max-width: 680px;
+}
+
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.co-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 24px;
+
+  padding: 8px 14px;
+
+  border: 1px solid rgba(45, 212, 191, 0.18);
+
+  border-radius: 999px;
+
+  background: rgba(20, 184, 166, 0.04);
+
+  color: #94a3b8;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.12em;
+
+  text-transform: uppercase;
+}
+
+
+.co-hero__status-dot {
+  width: 7px;
+  height: 7px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #34d399;
+
+  box-shadow:
+    0 0 0 4px rgba(52, 211, 153, 0.08);
+}
+
+
+/* =========================================================
+   NAME
+========================================================= */
+
+.co-hero__title {
+  margin: 0;
+
+  color: #f8fafc;
+
+  font-size: clamp(3.4rem, 6vw, 5.5rem);
+
+  font-weight: 650;
+
+  line-height: 0.98;
+
+  letter-spacing: -0.055em;
+}
+
+
+.co-hero__title span {
+  color: #2dd4bf;
+}
+
+
+/* =========================================================
+   PROFESSIONAL TITLE
+========================================================= */
+
+.co-hero__subtitle {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin: 28px 0 0;
+
+  color: #e2e8f0;
+
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+
+  font-weight: 500;
+
+  line-height: 1.4;
+}
+
+
+.co-hero__divider {
+  color: #475569;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.co-hero__desc {
+  max-width: 620px;
+
+  margin: 24px 0 0;
+
+  color: #94a3b8;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   TECHNOLOGY TAGS
+========================================================= */
+
+.co-hero__tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-top: 26px;
+}
+
+
+.co-hero__tag {
+  padding: 7px 11px;
+
+  border: 1px solid #1e293b;
+
+  border-radius: 6px;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  color: #94a3b8;
+
+  font-family: monospace;
+
+  font-size: 11px;
+
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+
+.co-hero__tag:hover {
+  border-color: rgba(45, 212, 191, 0.35);
+
+  background: rgba(20, 184, 166, 0.04);
+
+  color: #2dd4bf;
+}
+
+
+/* =========================================================
+   CTA BUTTONS
+========================================================= */
+
+.co-hero__cta {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 32px;
+}
+
+
+.co-hero__btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  min-height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 7px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+
+.co-hero__btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* PRIMARY */
+
+.co-hero__btn--primary {
+  background: #14b8a6;
+
+  color: #041018;
+}
+
+
+.co-hero__btn--primary:hover {
+  background: #2dd4bf;
+}
+
+
+/* SECONDARY */
+
+.co-hero__btn--secondary {
+  border: 1px solid #334155;
+
+  background: rgba(15, 23, 42, 0.4);
+
+  color: #e2e8f0;
+}
+
+
+.co-hero__btn--secondary:hover {
+  border-color: rgba(45, 212, 191, 0.4);
+
+  color: #2dd4bf;
+}
+
+
+/* =========================================================
+   SOCIAL LINKS
+========================================================= */
+
+.co-hero__socials {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin-top: 28px;
+}
+
+
+.co-hero__social-label {
+  margin-right: 3px;
+
+  color: #475569;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.18em;
+
+  text-transform: uppercase;
+}
+
+
+.co-hero__social {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+
+  border: 1px solid #1e293b;
+
+  border-radius: 7px;
+
+  color: #64748b;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.co-hero__social:hover {
+  transform: translateY(-2px);
+
+  border-color: rgba(45, 212, 191, 0.35);
+
+  color: #2dd4bf;
+}
+
+
+/* =========================================================
+   RIGHT VISUAL
+========================================================= */
+
+.co-hero__visual {
+  width: 100%;
+
+  max-width: 430px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   PROFILE PHOTO
+========================================================= */
+
+.co-hero__photo-wrapper {
+  position: relative;
+
+  width: 100%;
+
+  padding: 7px;
+
+  overflow: hidden;
+
+  border: 1px solid #1e293b;
+
+  border-radius: 20px;
+
+  background: #0b1728;
+
+  box-shadow:
+    0 30px 70px rgba(0, 0, 0, 0.35);
+}
+
+
+.co-hero__photo {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  aspect-ratio: 4 / 5;
+
+  object-fit: contain;
+
+  object-position: center;
+
+  border-radius: 14px;
+}
+
+
+/* =========================================================
+   PHOTO BOTTOM FADE
+========================================================= */
+
+.co-hero__photo-overlay {
+  position: absolute;
+
+  left: 7px;
+  right: 7px;
+  bottom: 7px;
+
+  height: 30%;
+
+  border-radius: 0 0 14px 14px;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(6, 17, 31, 0.8),
+      transparent
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   PHOTO INFORMATION
+========================================================= */
+
+.co-hero__visual-info {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+  margin-top: 12px;
+}
+
+
+.co-hero__visual-info > div {
+  padding: 14px;
+
+  border: 1px solid #1e293b;
+
+  border-radius: 8px;
+
+  background: rgba(11, 23, 40, 0.65);
+}
+
+
+.co-hero__visual-label {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #475569;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.15em;
+
+  text-transform: uppercase;
+}
+
+
+.co-hero__visual-info strong {
+  color: #cbd5e1;
+
+  font-size: 12px;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .co-hero__inner {
+    padding: 110px 30px 70px;
+  }
+
+  .co-hero__grid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(300px, 0.75fr);
+
+    gap: 55px;
+  }
+
+  .co-hero__title {
+    font-size: clamp(3rem, 6vw, 4.5rem);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 760px) {
+
+  .co-hero {
+    min-height: auto;
+  }
+
+  .co-hero__inner {
+    padding: 105px 20px 60px;
+  }
+
+  .co-hero__grid {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 55px;
+  }
+
+  .co-hero__content {
+    max-width: none;
+  }
+
+  .co-hero__title {
+    font-size: clamp(3rem, 14vw, 4rem);
+  }
+
+  .co-hero__subtitle {
+    font-size: 1.05rem;
+  }
+
+  .co-hero__desc {
+    font-size: 15px;
+
+    line-height: 1.75;
+  }
+
+  .co-hero__visual {
+    max-width: 390px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .co-hero__inner {
+    padding: 95px 18px 50px;
+  }
+
+  .co-hero__eyebrow {
+    font-size: 9px;
+  }
+
+  .co-hero__title {
+    font-size: 2.9rem;
+  }
+
+  .co-hero__subtitle {
+    display: block;
+  }
+
+  .co-hero__divider {
+    display: none;
+  }
+
+  .co-hero__desc {
+    margin-top: 20px;
+  }
+
+  .co-hero__cta {
+    flex-direction: column;
+  }
+
+  .co-hero__btn {
+    width: 100%;
+  }
+
+  .co-hero__visual-info {
+    grid-template-columns: 1fr;
+  }
+
+}

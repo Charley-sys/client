@@ -1,91 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { skillsData, techStack } from "../data/skills";
 
-
-const skillsData = [
-  {
-    category: "Website Design & Frontend Development",
-    icon: "🌐",
-    color: "#185FA5",
-    bg: "#E6F1FB",
-    skills: [
-      { name: "React.js", level: 90 },
-      { name: "JavaScript", level: 92 },
-      { name: "HTML5 / CSS3", level: 95 },
-      { name: "Responsive Web Design", level: 92 },
-      { name: "Tailwind CSS", level: 88 },
-      { name: "UI / UX Design", level: 85 },
-      { name: "Accessibility Standards", level: 78 },
-    ],
-  },
-
-  {
-    category: "CMS & Full-Stack Development",
-    icon: "⚙️",
-    color: "#0F6E56",
-    bg: "#E1F5EE",
-    skills: [
-      { name: "WordPress", level: 88 },
-      { name: "Node.js", level: 85 },
-      { name: "Express.js", level: 85 },
-      { name: "MongoDB", level: 80 },
-      { name: "REST APIs", level: 90 },
-      { name: "Content Management Systems", level: 88 },
-      { name: "Website Deployment", level: 85 },
-    ],
-  },
-
-  {
-    category: "SEO, Performance & Security",
-    icon: "🚀",
-    color: "#993C1D",
-    bg: "#FAECE7",
-    skills: [
-      { name: "Search Engine Optimization (SEO)", level: 85 },
-      { name: "Performance Optimization", level: 82 },
-      { name: "Google Analytics Setup", level: 80 },
-      { name: "Mobile Optimization", level: 90 },
-      { name: "Website Security Best Practices", level: 80 },
-      { name: "Technical Documentation", level: 88 },
-      { name: "Cross-Browser Testing", level: 84 },
-    ],
-  },
-
-  {
-    category: "Professional Tools & Collaboration",
-    icon: "🛠️",
-    color: "#534AB7",
-    bg: "#EEEDFE",
-    skills: [
-      { name: "Git & GitHub", level: 90 },
-      { name: "Figma", level: 82 },
-      { name: "Project Coordination", level: 85 },
-      { name: "Client Communication", level: 88 },
-      { name: "Technical Support & Training", level: 84 },
-      { name: "Cloud Hosting Platforms", level: 75 },
-    ],
-  },
-];
-
-const techStack = [
-  "WordPress",
-  "React.js",
-  "Node.js",
-  "Express.js",
-  "MongoDB",
-  "JavaScript",
-  "Tailwind CSS",
-  "REST APIs",
-  "SEO",
-  "Google Analytics",
-  "Responsive Design",
-  "UI/UX Design",
-  "Git & GitHub",
-  "Figma",
-  "Website Security",
-  "CMS Management",
-];
-
-
+const ACCENT = "#2dd4bf";
 
 function SkillBar({ name, level, color, animate }) {
   return (
@@ -146,8 +62,8 @@ function SkillCard({ group, animate }) {
         transition: "border-color 0.2s, box-shadow 0.2s",
       }}
       onMouseEnter={(e) => {
-        e.currentTarget.style.borderColor = "#C5C5C5";
-        e.currentTarget.style.boxShadow = "0 2px 16px rgba(0,0,0,0.06)";
+        e.currentTarget.style.borderColor = ACCENT;
+        e.currentTarget.style.boxShadow = "0 2px 16px rgba(45, 212, 191, 0.18)";
       }}
       onMouseLeave={(e) => {
         e.currentTarget.style.borderColor = "#E5E5E5";
@@ -229,8 +145,6 @@ const Skills = () => {
     <>
       {/* Google Font import */}
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
-
         .skills-section * {
           box-sizing: border-box;
         }
@@ -254,8 +168,8 @@ const Skills = () => {
         }
 
         .tag-pill:hover {
-          border-color: #185FA5;
-          color: #185FA5;
+          border-color: #2dd4bf;
+          color: #14b8a6;
         }
 
         @keyframes fadeUp {
@@ -307,7 +221,7 @@ const Skills = () => {
               }}
             >
               Skills &amp;{" "}
-              <em style={{ color: "#185FA5", fontStyle: "italic" }}>
+              <em style={{ color: "#2dd4bf", fontStyle: "italic" }}>
                 Expertise
               </em>
             </h2>

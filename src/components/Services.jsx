@@ -1,63 +1,7 @@
 import { useState } from "react";
+import services from "../data/services";
 
-const services = [
-  {
-    icon: "🏥",
-    title: "NGO Digital Platforms & Websites",
-    description:
-      "Design and development of professional NGO websites focused on impact storytelling, donor engagement, transparency, and public communication.",
-    accent: "#185FA5",
-    accentBg: "#E6F1FB",
-  },
-  {
-    icon: "💻",
-    title: "Custom Full-Stack Web Systems",
-    description:
-      "Scalable web applications using React, Node.js, and databases, designed for organizational workflows and operational efficiency.",
-    accent: "#534AB7",
-    accentBg: "#EEEDFE",
-  },
-  {
-    icon: "💰",
-    title: "Donations & Payment Systems Integration",
-    description:
-      "Secure integration of M-Pesa, card payments, and global donation platforms to enable seamless fundraising and supporter contributions.",
-    accent: "#0F6E56",
-    accentBg: "#E1F5EE",
-  },
-  {
-    icon: "📊",
-    title: "Impact Reporting & Data Platforms",
-    description:
-      "Development of dashboards and reporting systems to communicate program outcomes, impact metrics, and transparency to stakeholders and donors.",
-    accent: "#185FA5",
-    accentBg: "#E6F1FB",
-  },
-  {
-    icon: "⚙️",
-    title: "CMS Development & Capacity Building",
-    description:
-      "WordPress and CMS-based solutions designed for non-technical teams, including training and documentation for independent content management.",
-    accent: "#993C1D",
-    accentBg: "#FAECE7",
-  },
-  {
-    icon: "🔐",
-    title: "Web Security, Performance & Reliability",
-    description:
-      "Implementation of SSL, optimized performance, secure architecture, automated backups, and maintenance best practices for stable systems.",
-    accent: "#534AB7",
-    accentBg: "#EEEDFE",
-  },
-  {
-    icon: "🧬",
-    title: "Healthcare & Biomedical Technology Support",
-    description:
-      "Technical and digital solutions supporting healthcare facilities, biomedical equipment workflows, and clinical systems integration.",
-    accent: "#0F6E56",
-    accentBg: "#E1F5EE",
-  },
-];
+const ACCENT = "#2dd4bf";
 
 function ServiceCard({ service, index }) {
   const [hovered, setHovered] = useState(false);
@@ -147,8 +91,6 @@ const Services = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
-
         @keyframes fadeUp {
           from { opacity: 0; transform: translateY(18px); }
           to   { opacity: 1; transform: translateY(0); }
@@ -214,7 +156,7 @@ const Services = () => {
               }}
             >
               Services I{" "}
-              <em style={{ color: "#185FA5", fontStyle: "italic" }}>
+              <em style={{ color: ACCENT, fontStyle: "italic" }}>
                 offer
               </em>
             </h2>
@@ -263,26 +205,27 @@ const Services = () => {
             >
               Need something custom? Let's talk.
             </p>
+
             <a
               href="#contact"
               style={{
                 fontSize: "13px",
                 fontWeight: 500,
-                color: "#185FA5",
+                color: ACCENT,
                 textDecoration: "none",
                 padding: "8px 20px",
-                border: "1px solid #185FA5",
+                border: `1px solid ${ACCENT}`,
                 borderRadius: "99px",
                 transition: "background 0.2s, color 0.2s",
                 display: "inline-block",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = "#185FA5";
-                e.currentTarget.style.color = "#fff";
+                e.currentTarget.style.backgroundColor = ACCENT;
+                e.currentTarget.style.color = "#053b36";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.backgroundColor = "transparent";
-                e.currentTarget.style.color = "#185FA5";
+                e.currentTarget.style.color = ACCENT;
               }}
             >
               Get in touch →

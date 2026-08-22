@@ -1,288 +1,171 @@
-// src/components/Hero.jsx
+
 
 import { motion } from "framer-motion";
 import {
   ArrowRight,
-  Mail,
   Github,
   Linkedin,
+  Mail,
   FileText,
-  Briefcase,
-  Award,
-  Clock,
-  Globe,
-  Code,
-  Database,
-  Server,
-  ShieldCheck,
-  MonitorSmartphone,
 } from "lucide-react";
 
-import profilePic from "../assets/images/charlesprofile.jpeg";
+import profilePic from "../assets/images/charlesprofile.png";
+import "./Hero.css";
+
+const tags = [
+  "React",
+  "Node.js",
+  "Python",
+  "MongoDB",
+  "REST APIs",
+  "WordPress",
+];
+
+const socials = [
+  {
+    icon: <Github size={18} />,
+    href: "https://github.com/Charley-sys",
+    label: "GitHub",
+  },
+  {
+    icon: <Linkedin size={18} />,
+    href: "https://www.linkedin.com/in/charlesotieno123/",
+    label: "LinkedIn",
+  },
+  {
+    icon: <Mail size={18} />,
+    href: "mailto:charlesotienoomondi@gmail.com",
+    label: "Email",
+  },
+];
+
+const fadeUp = {
+  hidden: {
+    opacity: 0,
+    y: 20,
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.65,
+      ease: "easeOut",
+    },
+  },
+};
 
 const Hero = () => {
-  const stats = [
-    {
-      icon: <Briefcase size={22} />,
-      value: "10+",
-      label: "Projects Delivered",
-    },
-    {
-      icon: <Clock size={22} />,
-      value: "4+",
-      label: "Years Technical Experience",
-    },
-    {
-      icon: <Globe size={22} />,
-      value: "3+",
-      label: "Industries Served",
-    },
-    {
-      icon: <Award size={22} />,
-      value: "100%",
-      label: "Responsive Designs",
-    },
-  ];
-
-  const skills = [
-    "WordPress",
-    "React",
-    "Responsive Design",
-    "UI/UX",
-    "SEO",
-    "CMS Development",
-    "Node.js",
-    "JavaScript",
-    "Performance Optimization",
-    "REST APIs",
-  ];
-
-  const techIcons = [
-    { icon: <Code size={18} />, label: "Frontend" },
-    { icon: <Server size={18} />, label: "Backend" },
-    { icon: <Database size={18} />, label: "Database" },
-    { icon: <ShieldCheck size={18} />, label: "Security" },
-    { icon: <MonitorSmartphone size={18} />, label: "Responsive" },
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.12,
-        delayChildren: 0.2,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: {
-      opacity: 0,
-      y: 20,
-    },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.7,
-      },
-    },
-  };
-
   return (
-    <section id="home" className="hero">
-      {/* Background */}
-      <div className="hero-background">
-        <motion.div
-          className="hero-bg-circle purple-circle"
-          animate={{
-            x: [0, 80, 0],
-            y: [0, -40, 0],
-          }}
-          transition={{
-            duration: 10,
-            repeat: Infinity,
-          }}
-        />
+    <section id="home" className="co-hero">
+      <div className="co-hero__inner">
+        <div className="co-hero__grid">
 
-        <motion.div
-          className="hero-bg-circle blue-circle"
-          animate={{
-            x: [0, -60, 0],
-            y: [0, 40, 0],
-          }}
-          transition={{
-            duration: 12,
-            repeat: Infinity,
-          }}
-        />
-      </div>
+          {/* =========================
+              LEFT CONTENT
+          ========================== */}
 
-      <div className="container">
-        <div className="hero-grid">
-          {/* LEFT CONTENT */}
           <motion.div
-            variants={containerVariants}
+            className="co-hero__content"
             initial="hidden"
             animate="visible"
-            className="hero-content-left"
+            variants={{
+              hidden: {},
+              visible: {
+                transition: {
+                  staggerChildren: 0.1,
+                },
+              },
+            }}
           >
-            {/* Professional Badge */}
+            {/* Eyebrow */}
             <motion.div
-              variants={itemVariants}
-              className="hero-badge"
+              className="co-hero__eyebrow"
+              variants={fadeUp}
             >
-              <span className="badge-text">
-                Web Developer & Digital Solutions Specialist
-              </span>
+              <span className="co-hero__status-dot" />
+              Available for opportunities
             </motion.div>
 
-            {/* Main Heading */}
-            <motion.div
-              variants={itemVariants}
-              className="hero-title-container"
+            {/* Name */}
+            <motion.h1
+              className="co-hero__title"
+              variants={fadeUp}
             >
-              <h1 className="hero-title">
-                Charles <span className="gradient-text">Otieno</span>
-              </h1>
+              Charles{" "}
+              <span>Otieno</span>
+            </motion.h1>
 
-              <h2 className="hero-subtitle">
-                Building Modern, Scalable & User-Focused Digital Experiences
-              </h2>
-            </motion.div>
+            {/* Professional title */}
+            <motion.h2
+              className="co-hero__subtitle"
+              variants={fadeUp}
+            >
+              Full-Stack Web Developer
+              <span className="co-hero__divider">·</span>
+              Biomedical Engineer
+            </motion.h2>
 
             {/* Description */}
             <motion.p
-              variants={itemVariants}
-              className="hero-description"
+              className="co-hero__desc"
+              variants={fadeUp}
             >
-              I design and develop responsive websites and digital
-              platforms for businesses, healthcare institutions,
-              and organizations. Combining my background in
-              Biomedical Engineering with modern web technologies,
-              I create scalable systems that improve communication,
-              enhance workflows, and deliver impactful user experiences.
+              I build modern, scalable web applications and tech systems that solve real-world problems. Combining full-stack development with my Biomedical Engineering background, I create reliable, user-focused digital solutions that improve business operations, streamline workflows, and turn complex challenges into practical technology.
             </motion.p>
 
-            {/* Skills */}
+            {/* Technologies */}
             <motion.div
-              variants={itemVariants}
-              className="hero-skills-container"
+              className="co-hero__tags"
+              variants={fadeUp}
             >
-              {skills.map((skill) => (
-                <motion.div
-                  key={skill}
-                  whileHover={{
-                    scale: 1.05,
-                    y: -3,
-                  }}
-                  whileTap={{
-                    scale: 0.96,
-                  }}
-                  className="skill-tag"
+              {tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="co-hero__tag"
                 >
-                  {skill}
-                </motion.div>
+                  {tag}
+                </span>
               ))}
             </motion.div>
 
-            {/* Stats */}
+            {/* CTA */}
             <motion.div
-              variants={containerVariants}
-              className="hero-stats-grid"
+              className="co-hero__cta"
+              variants={fadeUp}
             >
-              {stats.map((stat) => (
-                <motion.div
-                  key={stat.label}
-                  variants={itemVariants}
-                  whileHover={{
-                    y: -5,
-                    scale: 1.03,
-                  }}
-                  className="stat-card"
-                >
-                  <div className="stat-icon-wrapper">
-                    {stat.icon}
-                  </div>
-
-                  <div className="stat-content">
-                    <div className="stat-value">
-                      {stat.value}
-                    </div>
-
-                    <div className="stat-label">
-                      {stat.label}
-                    </div>
-                  </div>
-                </motion.div>
-              ))}
-            </motion.div>
-
-            {/* CTA Buttons */}
-            <motion.div
-              variants={itemVariants}
-              className="hero-buttons"
-            >
-              <motion.a
+              <a
                 href="#projects"
-                whileHover={{
-                  scale: 1.04,
-                }}
-                whileTap={{
-                  scale: 0.96,
-                }}
-                className="btn btn-primary"
+                className="co-hero__btn co-hero__btn--primary"
               >
-                Explore Portfolio
+                View My Work
                 <ArrowRight size={18} />
-              </motion.a>
+              </a>
 
-              <motion.a
-                href="#contact"
-                whileHover={{
-                  scale: 1.04,
-                }}
-                whileTap={{
-                  scale: 0.96,
-                }}
-                className="btn btn-secondary"
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="co-hero__btn co-hero__btn--secondary"
               >
-                Contact Me
-                <Mail size={18} />
-              </motion.a>
+                <FileText size={17} />
+                Resume
+              </a>
             </motion.div>
 
-            {/* Social Links */}
+            {/* Social links */}
             <motion.div
-              variants={itemVariants}
-              className="hero-socials"
+              className="co-hero__socials"
+              variants={fadeUp}
             >
-              {[
-                {
-                  icon: <Github size={20} />,
-                  href: "https://github.com/Charley-sys",
-                  label: "GitHub",
-                },
-                {
-                  icon: <Linkedin size={20} />,
-                  href: "https://www.linkedin.com/in/charlesotieno123/",
-                  label: "LinkedIn",
-                },
-                {
-                  icon: <Mail size={20} />,
-                  href: "mailto:charlesotienoomondi@gmail.com",
-                  label: "Email",
-                },
-                {
-                  icon: <FileText size={20} />,
-                  href: "/resume.pdf",
-                  label: "Resume",
-                },
-              ].map((social) => (
-                <motion.a
+              <span className="co-hero__social-label">
+                Connect
+              </span>
+
+              {socials.map((social) => (
+                <a
                   key={social.label}
                   href={social.href}
+                  aria-label={social.label}
                   target={
                     social.href.startsWith("http")
                       ? "_blank"
@@ -293,106 +176,68 @@ const Hero = () => {
                       ? "noopener noreferrer"
                       : undefined
                   }
-                  whileHover={{
-                    y: -5,
-                    scale: 1.08,
-                  }}
-                  className="social-link"
+                  className="co-hero__social"
                 >
                   {social.icon}
-                </motion.a>
+                </a>
               ))}
             </motion.div>
           </motion.div>
 
-          {/* RIGHT VISUAL */}
+          {/* =========================
+              RIGHT IMAGE
+          ========================== */}
+
           <motion.div
+            className="co-hero__visual"
             initial={{
               opacity: 0,
-              scale: 0.9,
+              x: 25,
             }}
             animate={{
               opacity: 1,
-              scale: 1,
+              x: 0,
             }}
             transition={{
-              duration: 1,
+              duration: 0.8,
+              ease: "easeOut",
+              delay: 0.2,
             }}
-            className="hero-visual-container"
           >
-            <div className="profile-container">
-              {/* Orbit Icons */}
-              {techIcons.map((tech, index) => {
-                const angle =
-                  (index / techIcons.length) * 2 * Math.PI;
+            <div className="co-hero__photo-wrapper">
+              <img
+                src={profilePic}
+                alt="Charles Otieno - Full-Stack Web Developer and Biomedical Engineer"
+                className="co-hero__photo"
+              />
 
-                const radius = 130;
+              <div className="co-hero__photo-overlay" />
+            </div>
 
-                return (
-                  <motion.div
-                    key={tech.label}
-                    className="orbiting-tech-icon"
-                    style={{
-                      position: "absolute",
-                      left: "50%",
-                      top: "50%",
-                    }}
-                    animate={{
-                      x: [
-                        radius * Math.cos(angle),
-                        radius *
-                          Math.cos(angle + Math.PI),
-                        radius * Math.cos(angle),
-                      ],
-                      y: [
-                        radius * Math.sin(angle),
-                        radius *
-                          Math.sin(angle + Math.PI),
-                        radius * Math.sin(angle),
-                      ],
-                    }}
-                    transition={{
-                      duration: 18,
-                      repeat: Infinity,
-                      ease: "linear",
-                      delay: index * 0.3,
-                    }}
-                  >
-                    <div className="tech-icon-wrapper">
-                      {tech.icon}
-                    </div>
-                  </motion.div>
-                );
-              })}
+            {/* Small information underneath */}
+            <div className="co-hero__visual-info">
+              <div>
+                <span className="co-hero__visual-label">
+                  Based in
+                </span>
 
-              {/* Profile Card */}
-              <motion.div
-                className="profile-card"
-                animate={{
-                  y: [0, -10, 0],
-                }}
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-              >
-                <img
-                  src={profilePic}
-                  alt="Charles Otieno"
-                  className="profile-image"
-                />
+                <strong>
+                  Nairobi, Kenya
+                </strong>
+              </div>
 
-                <div className="profile-overlay">
-                  <h3>Charles Otieno</h3>
+              <div>
+                <span className="co-hero__visual-label">
+                  Focus
+                </span>
 
-                  <p>
-                    Web Developer & Digital Solutions Specialist
-                  </p>
-                </div>
-              </motion.div>
+                <strong>
+                  Software Development & Digital Solutions
+                </strong>
+              </div>
             </div>
           </motion.div>
+
         </div>
       </div>
     </section>

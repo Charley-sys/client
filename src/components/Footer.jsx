@@ -12,10 +12,12 @@ const Footer = () => {
           {/* About / Social Links */}
           <div className="footer-section">
             <h3 className="text-lg font-bold mb-4">Charles Otieno</h3>
-            <p className="text-sm text-gray-300 mb-6"></p>Biomedical Engineer, Technical Support Executive,
-              and Full-Stack Website Developer focused on
-              building scalable digital solutions for healthcare,
-              businesses, NGOs, and organizations.
+            <p className="text-sm text-gray-300 mb-6">
+              Biomedical Engineer, Technical Support Executive, and
+              Full-Stack Website Developer focused on building scalable
+              digital solutions for healthcare, businesses, NGOs, and
+              organizations.
+            </p>
             <div className="social-icons-container flex flex-wrap gap-3">
               {/* GitHub */}
               <a 
