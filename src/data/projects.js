@@ -14,7 +14,7 @@ import equipLynkImg from "../assets/images/equiplynk.jpeg";
 import joftechImg from "../assets/images/joftech.png";
 import davaldoImg from "../assets/images/davaldo.png";
 import axifamImg from "../assets/images/axifam.png";
-import zaneMalikImg from "../assets/images/zaneMalik.png";  
+import zaneMalikImg from "../assets/images/zanemalik.png";  
 
 const projects = [
   // ---------------- Startups & Products ----------------
