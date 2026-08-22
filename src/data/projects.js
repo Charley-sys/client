@@ -7,11 +7,10 @@
 // placeholder (initials on a gradient) instead.
 
 import soilIQImg from "../assets/images/SoilIQ.jpg";
-import medEquipmentImg from "../assets/images/medicalEquipment.jpg";
 import medinineImg from "../assets/images/medinine.png";
 import hospitalMSImg from "../assets/images/hospitalMS.jpg";
 import mamaHealthImg from "../assets/images/mamaHealth.jpg";
-import equipLynkImg from "../assets/images/equipLynk.jpeg";
+import equipLynkImg from "../assets/images/equiplynk.jpeg";
 import joftechImg from "../assets/images/joftech.png";
 import davaldoImg from "../assets/images/davaldo.png";
 import axifamImg from "../assets/images/axifam.png";
