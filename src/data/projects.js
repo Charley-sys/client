@@ -14,7 +14,8 @@ import equipLynkImg from "../assets/images/equiplynk.jpeg";
 import joftechImg from "../assets/images/joftech.png";
 import davaldoImg from "../assets/images/davaldo.png";
 import axifamImg from "../assets/images/axifam.png";
-import zaneMalikImg from "../assets/images/zanemalik.png";  
+import zaneMalikImg from "../assets/images/zanemalik.png"; 
+import advancedmedImg from "../assets/images/advancedmed.png"; 
 
 const projects = [
   // ---------------- Startups & Products ----------------
@@ -117,6 +118,20 @@ const projects = [
   link: null,
   image: zaneMalikImg,
   accent: "#C2410C",
+  featured: false,
+},
+{
+  title: "Advanced MedSupply",
+  category: "client",
+  type: "Client Project",
+  status: "Live",
+  description:
+    "Professional medical supplies and healthcare solutions website developed to showcase medical products, improve product visibility, strengthen customer engagement, and provide healthcare organizations with a modern and responsive digital experience.",
+  tech: ["React", "Responsive Design", "UI/UX", "SEO"],
+  demo: "https://advancedmedsupply.co.ke/",
+  link: null,
+  image: advancedmedImg,
+  accent: "#0F6E56",
   featured: false,
 },
 
