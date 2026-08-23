@@ -5,7 +5,7 @@
 export const skillsData = [
   {
     category: "Website Design & Frontend Development",
-    icon: "🌐",
+    
     color: "#185FA5",
     bg: "#E6F1FB",
     skills: [
@@ -20,7 +20,7 @@ export const skillsData = [
   },
   {
     category: "CMS & Full-Stack Development",
-    icon: "⚙️",
+    
     color: "#0F6E56",
     bg: "#E1F5EE",
     skills: [
@@ -35,7 +35,7 @@ export const skillsData = [
   },
   {
     category: "SEO, Performance & Security",
-    icon: "🚀",
+    
     color: "#993C1D",
     bg: "#FAECE7",
     skills: [
@@ -50,7 +50,7 @@ export const skillsData = [
   },
   {
     category: "Professional Tools & Collaboration",
-    icon: "🛠️",
+    
     color: "#534AB7",
     bg: "#EEEDFE",
     skills: [
